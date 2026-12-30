@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Yoldaşım",
+    "slug": "yoldasim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yoldasim.app",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.yoldasim.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "color": "#F26B4E"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Yoldaşım, check-in ve sohbet fotoğrafı seçebilmen için fotoğraflarına erişir.",
+          "cameraPermission": "Yoldaşım, check-in ve sohbet fotoğrafı çekebilmen için kamerayı kullanır.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "yoldasim",
+    "description": "Hedefin için online yol arkadaşı bul, birlikte seri yap."
+  }
+}

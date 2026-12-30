@@ -1,0 +1,19 @@
+# Sırlar ve ortam dosyaları: asla depoya girmemeli
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+
+# Derleme ve bağımlılıklar
+node_modules/
+dist/
+dist-check/
+.expo/
+web-build/
+.DS_Store
